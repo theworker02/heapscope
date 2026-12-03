@@ -39,7 +39,7 @@ jobs:
           bundler-cache: true
 
       - name: Configure RubyGems Credentials
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Build gem
         run: gem build heapscope.gemspec
