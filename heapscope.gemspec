@@ -16,7 +16,7 @@ Gem::Specification.new do |spec|
     long-running Ruby processes â€” without claiming a leak unless evidence is strong.
   DESC
   spec.homepage = "https://github.com/theworker02/heapscope"
-  spec.license = "Proprietary"
+  spec.license = "MIT"
   spec.required_ruby_version = ">= 3.1.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
